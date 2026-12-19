@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Play Night Ninja Duel",
+      "type": "process",
+      "command": "${workspaceFolder}/run.command",
+      "windows": {
+        "command": "cmd.exe",
+        "args": ["/d", "/c", "Play.cmd"]
+      },
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}

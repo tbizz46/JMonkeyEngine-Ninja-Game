@@ -1,2 +1,6 @@
 # Keep published POM metadata byte-for-byte, including upstream whitespace.
 dependencies/monkeywrench/poms/*.pom -whitespace
+
+# Keep Windows launchers compatible with cmd.exe, including on cross-platform clones.
+*.cmd text eol=crlf
+dependencies/windows-x64/*.zip binary
