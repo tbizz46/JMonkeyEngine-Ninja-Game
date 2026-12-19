@@ -1,0 +1,42 @@
+[
+  {
+    "name": "OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip",
+    "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip",
+    "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1"
+  },
+  {
+    "name": "natives/lwjgl-assimp-3.3.6-natives-windows.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-assimp/3.3.6/lwjgl-assimp-3.3.6-natives-windows.jar",
+    "sha256": "55dff4359950fec9a26d49f3fbb755de861508cad293ed110575eeee496291f1"
+  },
+  {
+    "name": "natives/lwjgl-jemalloc-3.3.6-natives-windows.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-jemalloc/3.3.6/lwjgl-jemalloc-3.3.6-natives-windows.jar",
+    "sha256": "58371e1a9ef74ba94f559a18dc0c88f95e5e04c57f2b31850614e4e0a7a98c33"
+  },
+  {
+    "name": "natives/lwjgl-3.3.6-natives-windows.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl/3.3.6/lwjgl-3.3.6-natives-windows.jar",
+    "sha256": "a8d8edda34718bf70f68d14de1295b5bfc0f477a9607a3a9705d9e2d88538a8c"
+  },
+  {
+    "name": "natives/lwjgl-opengl-3.3.6-natives-windows.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-opengl/3.3.6/lwjgl-opengl-3.3.6-natives-windows.jar",
+    "sha256": "b54a9d98686284947270e11e94c02aa15c30522119e7b80fcf0c98da6fa3c83c"
+  },
+  {
+    "name": "natives/lwjgl-openal-3.3.6-natives-windows.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-openal/3.3.6/lwjgl-openal-3.3.6-natives-windows.jar",
+    "sha256": "8ebb63e8014872709671161a896a720e2f09d038b0d3a33692218f7746504b35"
+  },
+  {
+    "name": "natives/lwjgl-glfw-3.3.6-natives-windows.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-glfw/3.3.6/lwjgl-glfw-3.3.6-natives-windows.jar",
+    "sha256": "7492d3f62a868f857173d85360bb58716cd3fe8563da18419dde858aed2deb41"
+  },
+  {
+    "name": "ecj-3.39.0.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/eclipse/jdt/ecj/3.39.0/ecj-3.39.0.jar",
+    "sha256": "01f5a92ac19bb2b3bf85e295a68f2c73c264369109158b566ce9b490af982948"
+  }
+]

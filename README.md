@@ -9,10 +9,35 @@ This is a first playable game, built with jMonkeyEngine 3.9.0.
 
 ## Play
 
+### Windows 10 or 11 on an Intel or AMD 64-bit PC
+
+1. In GitHub Desktop, select **JMonkeyEngine-Ninja-Game** and click **Fetch origin**.
+   While the Windows update is under review, choose **Current Branch → feature/windows-x64**.
+   Click **Pull origin** if offered.
+2. Choose **Repository → Show in Explorer** and double-click **Play.cmd**.
+   The first launch unpacks the included Java runtime locally. The launcher
+   compiles the game each time you start it.
+3. When the arena opens, press **Enter** to play.
+
+In VS Code, open the repository folder and press **Ctrl+Shift+B** to run the
+**Play Night Ninja Duel** task. You can also run `.\Play.cmd` in the terminal.
+No Java installation, SDK, debugger extension or separate game download is needed.
+
+If you only see `run.command`, check the branch and fetch again. That file is
+the Mac launcher. If Java setup was interrupted, close the game and retry
+`Play.cmd`. To reset the local copy, remove only the `jdk-…-jre` folder inside
+`.runtime` and relaunch. Windows needs the built-in `tar.exe` (Windows 10
+version 1803 or newer), a writable checkout and an OpenGL graphics driver.
+
+### macOS
+
 For the local Mac app, open `dist/Night Ninja Duel.app` and press **Enter**.
 That build is kept on the development Mac and is not stored in Git.
 For a fresh clone, install the jMonkeyEngine SDK beside this folder and
 double-click `run.command` to compile and play.
+
+### Controls
+
 The blue ring marks your ninja. The red ring marks the computer.
 Both use the ninja model shipped with the SDK.
 
@@ -37,7 +62,7 @@ Both ninjas turn toward each other. You can move around a strike to dodge it.
 The first ninja to reach zero health loses. Enter starts a fresh round.
 Leaving the window pauses the match.
 
-## Edit in jMonkeyEngine SDK
+## Edit in jMonkeyEngine SDK on macOS
 
 Choose **File > Open Project**, then select this `NightNinjaDuel` folder.
 The project uses the SDK's Ant project support. Run Project starts the game.
@@ -69,10 +94,15 @@ This project includes engine libraries copied from the installed SDK.
 
 This first version has one arena, one computer opponent, sound effects, and original background music.
 The angled camera tracks the center of the fight.
-It supports a keyboard on macOS Apple Silicon. There is no gamepad or
+It supports keyboard play on macOS Apple Silicon and Windows x64. There is no gamepad or
 multiplayer mode.
 
 ## Checks performed
+
+Windows checks are available in the repository terminal. Run
+`.\Play.cmd --build` to compile, `.\Play.cmd --test` for the five test
+suites and `.\Play.cmd --smoke` for the automated arena sequence.
+See [Windows dependencies and verification](dependencies/windows-x64/README.md).
 
 Combat checks passed for starting, missed swings, hit range, one hit per
 swing, reduced block damage, pause, defeat, rematch, and jump landing.
@@ -85,8 +115,8 @@ moon placement, and field brightness.
 The interface was checked for visible results, clear task labels,
 pause/resume and rematch, consistent keys, safe input states, control help,
 repeat play, a clear fight view, build failure messages, and help at start.
-Full manual combat balance, SDK Run Project, gamepad input, and other
-platforms have not been verified. This version has no save or upload flow.
+Full manual combat balance, SDK Run Project, gamepad input and a physical
+Windows PC remain unverified. This version has no save or upload flow.
 
 ## Reporting issues
 
